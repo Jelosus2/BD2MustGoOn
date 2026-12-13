@@ -1,0 +1,52 @@
+name: Bug report
+description: Report a problem with BD2 Must Go On.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Tell me what you were doing when the problem occurred. Include the exact error message if you saw one.
+      placeholder: I enabled Uncensored art and tapped Apply. The game closed, but the app still showed "Changes not applied".
+    validations:
+      required: true
+
+  - type: upload
+    id: attachments
+    attributes:
+      label: Logs and screenshots
+      description: |
+        In BD2 Must Go On, tap **⋮ → Export logs** and save the `.txt` file. You can attach it here along with any screenshots.
+        **Attachments are public.** Review them and remove any personal information before uploading.
+    validations:
+      required: false
+      accept: ".txt,.png,.jpg,.jpeg,.webp"
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: If you know how to reproduce the problem, what steps should I follow?
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Device and software versions
+      description: Skip this if you attached a log. Otherwise, share any details you know.
+      placeholder: |
+        Phone model
+        Android version
+        BD2 Must Go On version
+        Brown Dust 2 version
+        Shizuku version and status
+    validations:
+      required: false

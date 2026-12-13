@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest a new feature or an improvement to BD2 Must Go On.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: request
+    attributes:
+      label: What would you like to see?
+      description: Describe the change and how it would help you.
+    validations:
+      required: true
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples or screenshots
+      description: If you have an example in mind, describe it here or attach a screenshot.
+    validations:
+      required: false
