@@ -44,9 +44,11 @@ body:
       description: Skip this if you attached a log. Otherwise, share any details you know.
       placeholder: |
         Phone model
+        Chipset, if known
         Android version
         BD2 Must Go On version
         Brown Dust 2 version
-        Shizuku version and status
+        Shizuku variant (official, thedjchi or other), version and status
+        Any compatibility warning you saw
     validations:
       required: false
